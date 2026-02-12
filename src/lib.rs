@@ -47,7 +47,7 @@ fn optimize_from_memory<'a>(
 
 /// A Python module implemented in Rust.
 #[pymodule]
-fn oxipng(py: Python<'_>, m: &Bound<'_, PyModule>) -> PyResult<()> {
+fn _oxipng(py: Python<'_>, m: &Bound<'_, PyModule>) -> PyResult<()> {
     m.add("PngError", py.get_type::<error::PngError>())?;
     m.add_class::<types::RowFilter>()?;
     m.add_class::<types::Interlacing>()?;
